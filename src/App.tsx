@@ -26,9 +26,10 @@ import { StudyVaultSection } from './components/StudyVaultSection';
 import { BatchSection } from './components/BatchSection';
 import { MemoriesSection } from './components/MemoriesSection';
 import { EventsSection } from './components/EventsSection';
+import { ChaiWheelSection } from './components/ChaiWheelSection';
 import { StudioSection } from './components/StudioSection';
 
-const VALID_TABS: PageTab[] = ['pulse', 'study', 'batch', 'memories', 'events', 'studio'];
+const VALID_TABS: PageTab[] = ['pulse', 'study', 'batch', 'memories', 'events', 'wheel', 'studio'];
 
 function readTabFromHash(): PageTab {
   const hash = window.location.hash.replace('#', '') as PageTab;
@@ -287,6 +288,10 @@ export function App() {
             events={data.events}
             onOpenStudio={() => selectTab('studio')}
           />
+        )}
+
+        {activeTab === 'wheel' && (
+          <ChaiWheelSection students={data.students} onNotify={notify} />
         )}
 
         {activeTab === 'studio' && (

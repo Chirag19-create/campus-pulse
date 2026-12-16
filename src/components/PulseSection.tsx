@@ -3,6 +3,7 @@ import {
   ArrowRight,
   BellRing,
   BookOpen,
+  Coffee,
   ExternalLink,
   Pin,
   Search,
@@ -112,6 +113,14 @@ export function PulseSection({
                 >
                   <Users size={16} />
                   Explore The Batch
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-soft"
+                  onClick={() => onNavigate('wheel')}
+                >
+                  <Coffee size={16} />
+                  Who Pays for Chai?
                 </button>
                 {config.communityLink && (
                   <a

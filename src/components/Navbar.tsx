@@ -2,6 +2,7 @@ import {
   BookOpen,
   Calendar,
   Camera,
+  Coffee,
   Flame,
   Moon,
   PenSquare,
@@ -11,7 +12,7 @@ import {
 } from 'lucide-react';
 import type { SiteConfig } from '../types';
 
-export type PageTab = 'pulse' | 'study' | 'batch' | 'memories' | 'events' | 'studio';
+export type PageTab = 'pulse' | 'study' | 'batch' | 'memories' | 'events' | 'wheel' | 'studio';
 
 interface NavbarProps {
   config: SiteConfig;
@@ -28,6 +29,7 @@ const NAV_ITEMS: { id: PageTab; label: string; icon: typeof Flame }[] = [
   { id: 'batch', label: 'The Batch', icon: Users },
   { id: 'memories', label: 'Memories', icon: Camera },
   { id: 'events', label: 'Events', icon: Calendar },
+  { id: 'wheel', label: 'Chai Wheel', icon: Coffee },
 ];
 
 export function Navbar({
