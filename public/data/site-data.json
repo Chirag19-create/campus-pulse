@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-16T23:16:57.611Z",
+  "lastUpdated": "2026-12-16T23:33:22.891Z",
   "config": {
     "siteName": "CampusPulse",
     "batchLabel": "Batch '2026• B.tech CSE",
@@ -200,6 +200,15 @@
     }
   ],
   "memories": [
+    {
+      "id": "mem-mxqrnhsh-utyi",
+      "title": "Rudra's DL Photo",
+      "caption": "",
+      "tag": "Campus Life",
+      "date": "Dec 2026",
+      "imageUrl": "./uploads/1797463965423-WhatsApp_Image_2026-11-17_at_12.52.44_PM.jpeg",
+      "bgGradient": "linear-gradient(135deg, #4C1D95 0%, #9333EA 55%, #EC4899 100%)"
+    },
     {
       "id": "mem-1",
       "title": "2 AM Hackathon Table — Zero Sleep, Working Demo",
