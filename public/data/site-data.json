@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-16T23:11:03.282Z",
+  "lastUpdated": "2026-12-16T23:16:57.611Z",
   "config": {
     "siteName": "CampusPulse",
     "batchLabel": "Batch '2026• B.tech CSE",
@@ -9,7 +9,7 @@
     "heroSubtitle": "Daily campus updates, verified lecture notes & PYQs, deadline countdowns, and a spotlight for every builder, creator, and night-owl in our batch.",
     "statusMood": "End-sem prep + Winter Fest registrations open",
     "accentTheme": "violet",
-    "studioPasscode": "",
+    "studioPasscode": "108967",
     "communityLink": "https://youtube.com/@insideoutlab19?si=it21qiDkpXfJbNeg",
     "communityLabel": "Check out my youtube channel"
   },
