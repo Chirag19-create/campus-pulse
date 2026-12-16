@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { ExternalLink, Search, Sparkles, Star, Users } from 'lucide-react';
 import type { StudentProfile, StudentRoleTag } from '../types';
 import { getInitials, sanitizeExternalUrl } from '../lib/utils';
+import { TiltCard } from './TiltCard';
 
 interface BatchSectionProps {
   students: StudentProfile[];
@@ -82,8 +83,12 @@ export function BatchSection({ students, onOpenStudio }: BatchSectionProps) {
         </div>
 
         <div className="grid-3">
-          {filtered.map((student) => (
-            <article key={student.id} className="card">
+          {filtered.map((student, idx) => (
+            <TiltCard
+              key={student.id}
+              maxTilt={9}
+              style={{ animationDelay: `${idx * 50}ms` }}
+            >
               <div className="card-meta">
                 <span className="tag tag-accent">{student.roleTag}</span>
                 {student.featured && (
@@ -190,7 +195,7 @@ export function BatchSection({ students, onOpenStudio }: BatchSectionProps) {
                   )}
                 </div>
               </div>
-            </article>
+            </TiltCard>
           ))}
         </div>
       </div>

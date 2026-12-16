@@ -124,10 +124,10 @@ export function App() {
     }
   }
 
-  async function handlePublishToGitHub() {
+  async function handlePublishToGitHub(overrideConfig?: GitHubPublishConfig) {
     setIsPublishing(true);
     try {
-      await publishSiteDataToGitHub(githubConfig, data);
+      await publishSiteDataToGitHub(overrideConfig || githubConfig, data);
       clearLocalDraft();
       setHasUnsavedDraft(false);
       notify('Published live to GitHub! Your static host will update in ~30 seconds.');

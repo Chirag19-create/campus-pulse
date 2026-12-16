@@ -1,6 +1,7 @@
 import { Camera, HeartHandshake } from 'lucide-react';
 import type { MemoryItem, ShoutoutItem } from '../types';
 import { sanitizeExternalUrl } from '../lib/utils';
+import { TiltCard } from './TiltCard';
 
 interface MemoriesSectionProps {
   memories: MemoryItem[];
@@ -28,8 +29,12 @@ export function MemoriesSection({ memories, shoutouts, onOpenStudio }: MemoriesS
         </div>
 
         <div className="grid-3">
-          {memories.map((mem) => (
-            <article key={mem.id} className="card">
+          {memories.map((mem, idx) => (
+            <TiltCard
+              key={mem.id}
+              maxTilt={9}
+              style={{ animationDelay: `${idx * 50}ms` }}
+            >
               <div className="memory-visual" style={{ background: mem.bgGradient }}>
                 {mem.imageUrl && (
                   <img src={sanitizeExternalUrl(mem.imageUrl)} alt={mem.title} />
@@ -42,7 +47,7 @@ export function MemoriesSection({ memories, shoutouts, onOpenStudio }: MemoriesS
               <p style={{ margin: 0, color: 'var(--text-muted)', fontSize: '0.88rem' }}>
                 {mem.caption}
               </p>
-            </article>
+            </TiltCard>
           ))}
         </div>
 
@@ -60,8 +65,12 @@ export function MemoriesSection({ memories, shoutouts, onOpenStudio }: MemoriesS
           </div>
 
           <div className="grid-3">
-            {shoutouts.map((s) => (
-              <article key={s.id} className="card">
+            {shoutouts.map((s, idx) => (
+              <TiltCard
+                key={s.id}
+                maxTilt={7}
+                style={{ animationDelay: `${idx * 50}ms` }}
+              >
                 <div className="card-meta">
                   <span className="tag tag-accent">{s.vibe}</span>
                   <span className="font-mono">{s.date}</span>
@@ -75,7 +84,7 @@ export function MemoriesSection({ memories, shoutouts, onOpenStudio }: MemoriesS
                     — {s.from}
                   </span>
                 </div>
-              </article>
+              </TiltCard>
             ))}
           </div>
         </div>

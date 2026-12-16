@@ -43,7 +43,7 @@ interface StudioSectionProps {
   isPublishing: boolean;
   onUpdateData: (updater: (prev: SiteData) => SiteData) => void;
   onSaveLocally: () => Promise<void>;
-  onPublishToGitHub: () => Promise<void>;
+  onPublishToGitHub: (overrideConfig?: GitHubPublishConfig) => Promise<void>;
   onSaveGitHubConfig: (cfg: GitHubPublishConfig) => void;
   onUploadFile: (file: File) => Promise<string | null>;
   onDiscardDraft: () => void;
@@ -482,7 +482,7 @@ export function StudioSection({
               type="button"
               className={`btn ${isLocalDev ? 'btn-soft' : 'btn-primary'}`}
               disabled={isPublishing}
-              onClick={onPublishToGitHub}
+              onClick={() => void onPublishToGitHub()}
             >
               <CloudUpload size={15} />
               {isPublishing ? 'Publishing...' : 'Publish Live to GitHub'}
@@ -1456,7 +1456,7 @@ export function StudioSection({
                       disabled={isPublishing}
                       onClick={() => {
                         onSaveGitHubConfig(ghDraft);
-                        void onPublishToGitHub();
+                        void onPublishToGitHub(ghDraft);
                       }}
                     >
                       <CloudUpload size={15} />

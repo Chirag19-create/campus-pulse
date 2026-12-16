@@ -13,6 +13,7 @@ import {
 import type { CampusUpdate, ClassPoll, SiteConfig, UpdateCategory } from '../types';
 import { formatRelativeDate, sanitizeExternalUrl } from '../lib/utils';
 import type { PageTab } from './Navbar';
+import { TiltCard } from './TiltCard';
 
 interface PulseSectionProps {
   config: SiteConfig;
@@ -240,11 +241,15 @@ export function PulseSection({
             </div>
           ) : (
             <div className="grid-2">
-              {filteredUpdates.map((item) => {
+              {filteredUpdates.map((item, idx) => {
                 const isExpanded = expandedId === item.id;
                 const itemReacts = reactions[item.id] || [];
                 return (
-                  <article key={item.id} className="card">
+                  <TiltCard
+                    key={item.id}
+                    maxTilt={6}
+                    style={{ animationDelay: `${idx * 45}ms` }}
+                  >
                     <div className="card-meta">
                       <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
                         <span className="tag tag-accent">{item.category}</span>
@@ -318,7 +323,7 @@ export function PulseSection({
                         Share
                       </button>
                     </div>
-                  </article>
+                  </TiltCard>
                 );
               })}
             </div>

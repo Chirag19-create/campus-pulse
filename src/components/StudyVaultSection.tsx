@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { BookOpen, Download, ExternalLink, FileText, Search } from 'lucide-react';
 import type { StudyResource, StudyType } from '../types';
 import { sanitizeExternalUrl } from '../lib/utils';
+import { TiltCard } from './TiltCard';
 
 interface StudyVaultSectionProps {
   resources: StudyResource[];
@@ -114,11 +115,15 @@ export function StudyVaultSection({ resources, onOpenStudio }: StudyVaultSection
           </div>
         ) : (
           <div className="grid-2">
-            {filtered.map((item) => {
+            {filtered.map((item, idx) => {
               const safeUrl = sanitizeExternalUrl(item.url);
               const isLocalUpload = safeUrl.startsWith('./uploads/');
               return (
-                <article key={item.id} className="card">
+                <TiltCard
+                  key={item.id}
+                  maxTilt={6}
+                  style={{ animationDelay: `${idx * 45}ms` }}
+                >
                   <div className="card-meta">
                     <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
                       <span className="tag tag-accent">{item.subject}</span>
@@ -166,7 +171,7 @@ export function StudyVaultSection({ resources, onOpenStudio }: StudyVaultSection
                       {isLocalUpload ? 'Download File' : 'Open Resource'}
                     </a>
                   </div>
-                </article>
+                </TiltCard>
               );
             })}
           </div>

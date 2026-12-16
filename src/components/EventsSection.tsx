@@ -1,6 +1,7 @@
 import { Calendar, Clock, ExternalLink, MapPin } from 'lucide-react';
 import type { CampusEvent } from '../types';
 import { buildGoogleCalendarUrl, getCountdownParts, sanitizeExternalUrl } from '../lib/utils';
+import { TiltCard } from './TiltCard';
 
 interface EventsSectionProps {
   events: CampusEvent[];
@@ -31,7 +32,7 @@ export function EventsSection({ events, onOpenStudio }: EventsSectionProps) {
         </div>
 
         <div className="grid-2">
-          {sorted.map((evt) => {
+          {sorted.map((evt, idx) => {
             const countdown = getCountdownParts(evt.dateIso);
             const dateObj = new Date(evt.dateIso);
             const formattedDate = Number.isNaN(dateObj.getTime())
@@ -45,7 +46,11 @@ export function EventsSection({ events, onOpenStudio }: EventsSectionProps) {
                 });
 
             return (
-              <article key={evt.id} className="card">
+              <TiltCard
+                key={evt.id}
+                maxTilt={6}
+                style={{ animationDelay: `${idx * 45}ms` }}
+              >
                 <div className="card-meta">
                   <span className="tag tag-accent">{evt.category}</span>
                   <span
@@ -102,7 +107,7 @@ export function EventsSection({ events, onOpenStudio }: EventsSectionProps) {
                     </a>
                   )}
                 </div>
-              </article>
+              </TiltCard>
             );
           })}
         </div>
