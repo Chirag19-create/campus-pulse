@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-17T02:30:00+05:30",
+  "lastUpdated": "2026-12-16T23:11:03.282Z",
   "config": {
     "siteName": "CampusPulse",
-    "batchLabel": "Batch '27 • Class Hub",
-    "collegeName": "Northbridge Institute of Tech",
-    "heroTitle": "Everything happening on campus, in one shared tab.",
+    "batchLabel": "Batch '2026• B.tech CSE",
+    "collegeName": "IILM University Greater Noida",
+    "heroTitle": "Created by - Chirag Sharma: Everything happening on campus, in one shared tab.",
     "heroSubtitle": "Daily campus updates, verified lecture notes & PYQs, deadline countdowns, and a spotlight for every builder, creator, and night-owl in our batch.",
     "statusMood": "End-sem prep + Winter Fest registrations open",
-    "accentTheme": "cobalt",
+    "accentTheme": "violet",
     "studioPasscode": "",
-    "communityLink": "https://chat.whatsapp.com/",
-    "communityLabel": "Join Class Group"
+    "communityLink": "https://youtube.com/@insideoutlab19?si=it21qiDkpXfJbNeg",
+    "communityLabel": "Check out my youtube channel"
   },
   "updates": [
     {
@@ -117,7 +117,12 @@
       "roleTag": "Developer",
       "yearBranch": "2nd Year • CSE",
       "bio": "Full-stack tinkerer building tools for campus life. Usually at the canteen with an iced coffee.",
-      "skills": ["React", "TypeScript", "Node.js", "UI Systems"],
+      "skills": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "UI Systems"
+      ],
       "featuredProject": "Built MessMenu Bot (1.2k weekly campus users)",
       "currentlyInto": "Fred again.. & late-night hackathons",
       "avatarColor": "linear-gradient(135deg, #2563EB, #7C3AED)",
@@ -135,7 +140,12 @@
       "roleTag": "Designer",
       "yearBranch": "2nd Year • Design & CS",
       "bio": "Visual designer, fest poster lead, and obsessive Figma component organizer.",
-      "skills": ["Figma", "Motion", "Brand Identity", "3D"],
+      "skills": [
+        "Figma",
+        "Motion",
+        "Brand Identity",
+        "3D"
+      ],
       "featuredProject": "Aurora 2026 Visual Identity & Stage Motion Pack",
       "currentlyInto": "Analog film photography & typography zines",
       "avatarColor": "linear-gradient(135deg, #F97316, #EC4899)",
@@ -152,7 +162,12 @@
       "roleTag": "Builder",
       "yearBranch": "3rd Year • ECE",
       "bio": "Hardware + AI nerd. Turns broken drones and ESP32 boards into hackathon demos.",
-      "skills": ["Python", "Embedded", "Robotics", "CAD"],
+      "skills": [
+        "Python",
+        "Embedded",
+        "Robotics",
+        "CAD"
+      ],
       "featuredProject": "Smart Hostel Energy Monitor (SIH Finalist)",
       "currentlyInto": "F1 telemetry & synthwave",
       "avatarColor": "linear-gradient(135deg, #059669, #10B981)",
@@ -169,7 +184,12 @@
       "roleTag": "Creator",
       "yearBranch": "2nd Year • IT",
       "bio": "Shoots campus vlogs, hostel jam sessions, and quick 60-second exam survival reels.",
-      "skills": ["Video Editing", "Color Grading", "Storytelling", "Podcasts"],
+      "skills": [
+        "Video Editing",
+        "Color Grading",
+        "Storytelling",
+        "Podcasts"
+      ],
       "featuredProject": "Class ’27 Documentary Mini-Series (Ep. 1–3)",
       "currentlyInto": "Indie acoustic sets & cold brew",
       "avatarColor": "linear-gradient(135deg, #8B5CF6, #06B6D4)",
@@ -266,9 +286,21 @@
     "question": "Post-exam batch hangout plan next Friday?",
     "active": true,
     "options": [
-      { "id": "opt-1", "label": "Rooftop Cafe + Board Games", "votes": 24 },
-      { "id": "opt-2", "label": "Bowling + Late-Night Food Street", "votes": 31 },
-      { "id": "opt-3", label": "Campus Lawn Movie Screening", "votes": 18 }
+      {
+        "id": "opt-1",
+        "label": "Rooftop Cafe + Board Games",
+        "votes": 24
+      },
+      {
+        "id": "opt-2",
+        "label": "Bowling + Late-Night Food Street",
+        "votes": 31
+      },
+      {
+        "id": "opt-3",
+        "label": "Campus Lawn Movie Screening",
+        "votes": 18
+      }
     ]
   }
 }
